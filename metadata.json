@@ -1,0 +1,6 @@
+{
+  "name": "Digilution",
+  "description": "Turning Ideas into Digital Solutions. Custom software development, business digitalization, intelligent automation, and scalable management platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
